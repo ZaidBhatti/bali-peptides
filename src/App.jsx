@@ -28,7 +28,7 @@ const whatsappLink =
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black via-purple-950 to-black text-white font-sans overflow-hidden">
+    <div className="min-h-[100dvh] bg-gradient-to-b from-black via-purple-950 to-black text-white font-sans overflow-hidden">
       {/* HERO */}
       <section className="relative flex flex-col items-center justify-center text-center px-6 py-32 animate-fadeIn">
 <div className="absolute w-[400px] h-[400px] bg-indigo-500/10 blur-3xl rounded-full bottom-0"></div>
